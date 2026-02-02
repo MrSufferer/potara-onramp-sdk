@@ -1,0 +1,41 @@
+import { TargetAsset } from "@potara/onramp-types";
+import { CookieStore, sessionMiddleware } from "hono-sessions";
+import { createMiddleware } from "hono/factory";
+
+export interface Device {
+  userAgent: string | null;
+}
+
+export interface Location {
+  country: string;
+  subdivision?: string;
+}
+
+export interface SessionData {
+  location: Location;
+  targetAsset: TargetAsset;
+  origin: string;
+  device: Device;
+  clientIp?: string;
+}
+
+export const cookieSessionMiddleware = createMiddleware(async (c, next) => {
+  const store = new CookieStore();
+  const isProd = c.env.ENVIRONMENT === "production";
+
+  console.log("environment", c.env.ENVIRONMENT);
+
+  const m = sessionMiddleware({
+    store,
+    encryptionKey: c.env.SESSION_ENCRYPTION_KEY,
+    expireAfterSeconds: 604800,
+    cookieOptions: {
+      sameSite: isProd ? "None" : "Lax",
+      path: "/",
+      httpOnly: true,
+      secure: isProd,
+    },
+  });
+
+  return m(c, next);
+});

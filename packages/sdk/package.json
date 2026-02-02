@@ -1,0 +1,35 @@
+{
+  "name": "@potara/onramp-sdk",
+  "version": "0.1.2",
+  "type": "module",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --tsconfig tsconfig.build.json",
+    "watch": "bun run build --watch"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/bun": "latest",
+    "@potara/onramp-types": "workspace:*",
+    "tsup": "^8.0.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@wagmi/core": "^2.17.2",
+    "dotenv": "^16.5.0",
+    "zod": "^3.25.32"
+  },
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src"
+  ]
+}

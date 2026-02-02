@@ -1,0 +1,26 @@
+{
+  "name": "@potara/onramp",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "deploy": "turbo deploy",
+    "test": "bunx playwright test",
+    "typecheck": "turbo typecheck",
+    "fmt": "prettier --write '**/*.{js,jsx,ts,tsx,json}'",
+    "fmt:check": "prettier --check '**/*.{js,jsx,ts,tsx,json}'"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@wagmi/connectors": "^7.0.2",
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.0",
+    "typescript": "^5"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "examples/*"
+  ],
+  "packageManager": "bun@1.3.0"
+}

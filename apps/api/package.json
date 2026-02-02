@@ -1,0 +1,24 @@
+{
+  "name": "@potara/onramp-api",
+  "scripts": {
+    "build": "echo 'Cloudflare Workers: No build needed, Wrangler handles bundling'",
+    "dev": "wrangler dev --port 8787",
+    "deploy": "CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.21.0",
+    "@hono/zod-validator": "^0.7.0",
+    "@potara/onramp-types": "workspace:*",
+    "@radr/shadowwire": "^1.1.15",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "hono": "^4.8.3",
+    "hono-sessions": "^0.7.3",
+    "privacycash": "^1.1.11"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250628.0",
+    "wrangler": "^4.4.0"
+  }
+}
