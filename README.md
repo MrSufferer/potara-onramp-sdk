@@ -1,7 +1,4 @@
 <div align="center">
-
-![Banner](https://pingpay.gitbook.io/docs/~gitbook/image?url=https%3A%2F%2F2412975227-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F4y2jIy2xuLBz44dN9ue8%252Fuploads%252FSQyN4aaPibfbicyP1LXZ%252FThe%2520Payment%2520Layer%2520for%2520the%2520Future%2520of%2520Commerce%2520%283%29.png%3Falt%3Dmedia%26token%3D4252f999-18ef-4435-8fca-517d0f4657ad&width=768&dpr=2&quality=100&sign=6277647b&sv=2)
-
 [website](https://potara.io) | [docs](https://docs.potara.io) | [@potara_io](https://x.com/potara_io)
 
 </div>
